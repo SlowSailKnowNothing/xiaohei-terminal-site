@@ -1,4 +1,4 @@
-# DESIGN.md：fanxu.dev 视觉与交互设计规范
+# DESIGN.md：xiaohei.dev 视觉与交互设计规范
 
 ## 1. 设计核心
 

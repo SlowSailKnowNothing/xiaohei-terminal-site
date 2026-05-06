@@ -1,4 +1,4 @@
-# PRD：fanxu.dev 个人终端网站
+# PRD：xiaohei.dev 个人终端网站
 
 ## 1. 项目背景
 
@@ -69,11 +69,11 @@
 首页展示：
 
 ```text
-fanxu.dev
+xiaohei.dev
 
 A personal console for AI coding, product experiments, and modern self-management.
 
-welcome to fanxu.dev
+welcome to xiaohei.dev
 A quiet personal console.
 
 Available commands:
@@ -183,7 +183,7 @@ found 3 projects.
    - Your AI reading buddy that understands you.
    - 标签：ai / reading / assistant / react
 
-3. fanxu.dev
+3. xiaohei.dev
    - This terminal-style portfolio and digital workspace.
    - 标签：web / terminal / typescript / next
 

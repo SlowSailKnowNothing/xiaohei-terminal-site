@@ -16,7 +16,7 @@ export function PageShell({
     <BrowserFrame tab={tab}>
       <div className="ambient-layer" aria-hidden="true" />
       <header className="site-header">
-        <Link href="/" className="brand">fanxu.dev</Link>
+        <Link href="/" className="brand">xiaohei.dev</Link>
         <Link href="/" className="tiny-control" aria-label="back home">—</Link>
       </header>
       <section className="page-intro">

@@ -1,6 +1,6 @@
 # CLAUDE.md：AI Coding 工作指南
 
-你正在为 `fanxu.dev` 这个个人终端网站写代码。
+你正在为 `xiaohei.dev` 这个个人终端网站写代码。
 
 ## 1. 项目目标
 
@@ -101,7 +101,7 @@ README.md
 - writing -> /writing
 - lab -> /projects
 - now -> /about#now
-- contact -> mailto:hello@fanxu.dev
+- contact -> mailto:hello@xiaohei.dev
 - clear -> 清空历史
 - home -> /
 

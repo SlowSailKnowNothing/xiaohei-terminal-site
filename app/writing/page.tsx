@@ -4,7 +4,7 @@ import { writingGroups } from "@/data/site";
 
 export default function WritingPage() {
   return (
-    <PageShell command="writing" loadingText="opening public notes..." tab="fanxu.dev / writing">
+    <PageShell command="writing" loadingText="opening public notes..." tab="xiaohei.dev / writing">
       <section className="writing-layout">
         <div className="writing-main">
           <article className="featured-article">
@@ -35,7 +35,7 @@ export default function WritingPage() {
             <p>◷ ~ 18 min read</p>
             <hr />
             <p>Notes are experiments in clarity. Published in the spirit of building in public.</p>
-            <em>— Fanxu</em>
+            <em>— Xiaohei</em>
           </article>
           <article>
             <h2>TAGS</h2>

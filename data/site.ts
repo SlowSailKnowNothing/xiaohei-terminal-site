@@ -4,7 +4,7 @@ export const commands = [
   { command: "writing", description: "essays and notes", href: "/writing" },
   { command: "lab", description: "experiments in AI coding", href: "/projects" },
   { command: "now", description: "what I am focusing on", href: "/about#now" },
-  { command: "contact", description: "ways to reach me", href: "mailto:hello@fanxu.dev" }
+  { command: "contact", description: "ways to reach me", href: "mailto:hello@xiaohei.dev" }
 ] as const;
 
 export const projects = [
@@ -27,13 +27,13 @@ export const projects = [
     preview: "xiaohei:\nThis chapter is great.\nShall we take some notes?\n> y_"
   },
   {
-    title: "fanxu.dev",
+    title: "xiaohei.dev",
     status: "live",
     description: "This terminal-style portfolio and digital workspace.",
     tags: ["web", "terminal", "typescript", "next"],
     version: "v1.0.0",
     date: "Mar 30, 2025",
-    preview: "fanxu.dev ~\n> whoami\nbuilder. thinker. learner.\n> _"
+    preview: "xiaohei.dev ~\n> whoami\nbuilder. thinker. learner.\n> _"
   }
 ] as const;
 

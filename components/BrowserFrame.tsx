@@ -1,6 +1,6 @@
-export function BrowserFrame({ children, tab = "fanxu.dev" }: { children: React.ReactNode; tab?: string }) {
+export function BrowserFrame({ children, tab = "xiaohei.dev" }: { children: React.ReactNode; tab?: string }) {
   return (
-    <main className="browser-shell" aria-label="fanxu.dev mock browser frame">
+    <main className="browser-shell" aria-label="xiaohei.dev mock browser frame">
       <div className="browser-topbar">
         <div className="traffic" aria-hidden="true">
           <span className="red" />
@@ -14,7 +14,7 @@ export function BrowserFrame({ children, tab = "fanxu.dev" }: { children: React.
         <span>←</span>
         <span>→</span>
         <span>↻</span>
-        <div className="address">▣ fanxu.dev</div>
+        <div className="address">▣ xiaohei.dev</div>
         <span>☆</span>
         <span>⋮</span>
       </div>
