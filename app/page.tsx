@@ -1,15 +1,16 @@
-import { BrowserFrame } from "@/components/BrowserFrame";
 import { TerminalHome } from "@/components/TerminalHome";
 
 export default function HomePage() {
   return (
-    <BrowserFrame tab="xiaohei.dev">
-      <div className="ambient-layer" aria-hidden="true" />
-      <header className="site-header">
-        <span className="brand">xiaohei.dev</span>
-        <span className="tiny-control" aria-hidden="true">—</span>
-      </header>
+    <>
+      <nav className="statusbar">
+        <span className="statusbar-brand">xiaohei.dev</span>
+        <div className="statusbar-right">
+          <span>shanghai · 上海</span>
+          <span className="status-dot" />
+        </div>
+      </nav>
       <TerminalHome />
-    </BrowserFrame>
+    </>
   );
 }
