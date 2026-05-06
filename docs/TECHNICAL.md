@@ -121,7 +121,7 @@ CSS 使用 `@media (max-width: 900px)`：
 
 ```tsx
 export const metadata: Metadata = {
-  title: "fanxu.dev — personal console",
+  title: "xiaohei.dev — personal console",
   description: "A personal console for AI coding, product experiments, and modern self-management."
 };
 ```
@@ -207,7 +207,7 @@ app/projects/[slug]/page.tsx
 
 上线前注意：
 
-- 不要暴露私人邮箱，可先使用 `hello@fanxu.dev`
+- 不要暴露私人邮箱，可先使用 `hello@xiaohei.dev`
 - 不要暴露真实内部公司信息
 - 项目复盘避免涉及公司敏感业务
 

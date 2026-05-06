@@ -1,4 +1,4 @@
-# fanxu.dev — Personal Console Website
+# xiaohei.dev — Personal Console Website
 
 一个终端式个人网站 Demo，用于展示个人身份、AI Coding 项目、文章与公开笔记。
 

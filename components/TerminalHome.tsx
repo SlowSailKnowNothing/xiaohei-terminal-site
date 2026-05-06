@@ -60,7 +60,7 @@ export function TerminalHome() {
     <section className="home-grid">
       <p className="home-tagline">A personal console for AI coding, product experiments, and modern self-management.</p>
       <div className="terminal-panel">
-        <p>welcome to fanxu.dev</p>
+        <p>welcome to xiaohei.dev</p>
         <p>A quiet personal console.</p>
         <br />
         <p>Available commands:</p>

@@ -10,9 +10,9 @@ const facts = [
 
 export default function AboutPage() {
   return (
-    <PageShell command="about" loadingText="loading identity..." tab="about — fanxu.dev">
+    <PageShell command="about" loadingText="loading identity..." tab="about — xiaohei.dev">
       <section className="identity-card">
-        <h1>Fan Xu</h1>
+        <h1>Xiaohei</h1>
         <p className="identity-subtitle">R&amp;D Engineer / AI Coding Practitioner / Builder</p>
         <div className="identity-table">
           {facts.map(([icon, label, copy]) => (

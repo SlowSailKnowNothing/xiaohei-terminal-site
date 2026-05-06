@@ -20,7 +20,7 @@ npm run build
 
 ## 3. GitHub 部署方式
 
-1. 新建 GitHub 仓库，例如：`fanxu-terminal-site`
+1. 新建 GitHub 仓库，例如：`xiaohei-terminal-site`
 2. 将本项目 push 到仓库
 3. 登录 Vercel
 4. Import Project
@@ -69,8 +69,8 @@ OPENAI_API_KEY=
 在 Vercel Project Settings → Domains 中添加：
 
 ```text
-fanxu.dev
-www.fanxu.dev
+xiaohei.dev
+www.xiaohei.dev
 ```
 
 根据 Vercel 提示配置 DNS。
